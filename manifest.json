@@ -1,0 +1,21 @@
+{
+  "name": "Jan Galba - Weby a Servis PC",
+  "short_name": "Jan Galba",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#007AFF",
+  "description": "Profesionální tvorba webových stránek a servis počítačů ve Svitavách.",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/icon192/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/icon512/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
