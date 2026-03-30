@@ -43,16 +43,33 @@ document.addEventListener('DOMContentLoaded', () => {
         console.warn('No reveal elements found or observer failed.');
     }
 
+    // Mobile Menu Toggle
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    if (mobileMenu && navLinks) {
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Close menu when link is clicked
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+        });
+    }
+
     // Header Scroll Effect
-    const header = document.querySelector('header nav');
+    const header = document.querySelector('header');
     if (header) {
         window.addEventListener('scroll', () => {
             if (window.scrollY > 50) {
-                header.style.padding = '12px 32px';
-                header.style.background = 'rgba(10, 10, 10, 0.9)';
+                header.classList.add('scrolled');
             } else {
-                header.style.padding = '24px 32px';
-                header.style.background = 'rgba(10, 10, 10, 0.7)';
+                header.classList.remove('scrolled');
             }
         });
     }

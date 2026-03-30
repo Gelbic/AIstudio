@@ -168,6 +168,11 @@ header {
   width: 100%;
   z-index: 1000;
   padding: 20px 0;
+  transition: var(--transition);
+}
+
+header.scrolled {
+  padding: 10px 0;
 }
 
 nav {
@@ -176,6 +181,9 @@ nav {
   align-items: center;
   padding: 12px 32px !important;
   border-radius: 100px;
+  width: calc(100% - 80px); /* Ensure it doesn't hit edges too hard */
+  max-width: var(--container-max);
+  margin: 0 auto;
 }
 
 .logo {
@@ -183,6 +191,7 @@ nav {
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  flex-shrink: 0;
 }
 
 .logo span {
@@ -196,8 +205,9 @@ nav {
 
 .nav-links {
   display: flex;
-  gap: 40px;
+  gap: 32px;
   list-style: none;
+  align-items: center;
 }
 
 .nav-links a {
@@ -208,10 +218,29 @@ nav {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   transition: var(--transition);
+  white-space: nowrap;
 }
 
 .nav-links a:hover, .nav-links a.active {
   color: var(--accent);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 1001;
+  padding: 10px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: white;
+  transition: var(--transition);
 }
 
 /* --- Hero Section --- */
@@ -407,6 +436,12 @@ footer {
 
 /* --- Responsive --- */
 
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 20px;
+  }
+}
+
 @media (max-width: 1024px) {
   .grid-12, .hero-grid, .footer-grid {
     grid-template-columns: repeat(6, 1fr);
@@ -420,8 +455,32 @@ footer {
     display: none;
   }
   
+  /* Mobile Nav */
+  .menu-toggle {
+    display: flex;
+  }
+
   .nav-links {
-    display: none;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    height: 100vh;
+    background: var(--surface);
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1000;
+    border-left: 1px solid var(--glass-border);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 1.5rem;
   }
   
   .footer-brand, .footer-links, .footer-contact {
@@ -431,15 +490,33 @@ footer {
 
 @media (max-width: 768px) {
   :root {
-    --section-spacing: 100px;
+    --section-spacing: 80px;
   }
   
   .container {
-    padding: 0 24px;
+    padding: 0 20px;
+  }
+
+  nav {
+    width: calc(100% - 40px);
+    padding: 8px 20px !important;
   }
   
   .display-1 {
-    font-size: 3.5rem;
+    font-size: 3rem;
+  }
+
+  .display-2 {
+    font-size: 2.2rem;
+  }
+
+  .grid-12 {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    padding: 32px;
   }
 }
 

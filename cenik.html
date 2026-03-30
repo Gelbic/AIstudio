@@ -22,6 +22,11 @@
             <div class="logo">
                 <a href="index.html">GALBA<span>.</span></a>
             </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
             <ul class="nav-links">
                 <li><a href="index.html">Start</a></li>
                 <li><a href="sluzby.html">Služby</a></li>
@@ -53,42 +58,77 @@
         <section>
             <div class="container">
                 <div class="grid-12">
-                    <div class="card" style="grid-column: 1 / 5;" data-reveal>
-                        <span class="mono mb-4">Web / Vizitka</span>
-                        <h3 class="display-2" style="font-size: 2.5rem;">od 9 900 Kč</h3>
-                        <p class="text-muted mb-8">Ideální pro start podnikání. Jednostránkový web s důrazem na konverzi a mobilní zařízení.</p>
+                    <div class="card" style="grid-column: span 4;" data-reveal>
+                        <span class="mono mb-4">Web / Start</span>
+                        <h3 class="display-2" style="font-size: 2.5rem;">od 8 500 Kč</h3>
+                        <p class="text-muted mb-8">Základní prezentační web (onepage). Ideální pro start podnikání.</p>
                         <ul class="mono" style="font-size: 0.8rem; list-style: none; padding: 0;">
+                            <li class="mb-2">/ Moderní onepage</li>
                             <li class="mb-2">/ Responzivní design</li>
-                            <li class="mb-2">/ Základní SEO</li>
-                            <li class="mb-2">/ Kontaktní formulář</li>
+                            <li class="mb-2">/ SEO základ</li>
+                            <li class="mb-2">/ Kontaktní sekce</li>
                         </ul>
                     </div>
-                    <div class="card" style="grid-column: 5 / 13; border-color: var(--accent);" data-reveal>
-                        <span class="mono mb-4" style="color: var(--accent);">Web / Firemní</span>
-                        <h3 class="display-2" style="font-size: 3.5rem;">od 19 900 Kč</h3>
-                        <p class="lead mb-8">Komplexní řešení pro firmy, které chtějí dominovat na trhu. Více stránek, pokročilé funkce a správa obsahu.</p>
-                        <div class="grid-12" style="gap: 20px;">
-                            <ul class="mono" style="grid-column: span 6; font-size: 0.8rem; list-style: none; padding: 0;">
-                                <li class="mb-2">/ UX Architektura</li>
-                                <li class="mb-2">/ Administrační systém</li>
-                                <li class="mb-2">/ Pokročilé SEO</li>
-                            </ul>
-                            <ul class="mono" style="grid-column: span 6; font-size: 0.8rem; list-style: none; padding: 0;">
-                                <li class="mb-2">/ SSL & Bezpečnost</li>
-                                <li class="mb-2">/ Zaškolení do správy</li>
-                                <li class="mb-2">/ Analytika & Tracking</li>
-                            </ul>
-                        </div>
+                    <div class="card" style="grid-column: span 4; border-color: var(--accent);" data-reveal>
+                        <span class="mono mb-4" style="color: var(--accent);">Web / Standard</span>
+                        <h3 class="display-2" style="font-size: 2.5rem;">od 12 500 Kč</h3>
+                        <p class="text-muted mb-8">Rozšířená onepage pro firmu a služby. Důraz na výkon a konverzi.</p>
+                        <ul class="mono" style="font-size: 0.8rem; list-style: none; padding: 0;">
+                            <li class="mb-2">/ Více sekcí</li>
+                            <li class="mb-2">/ Kontaktní formulář</li>
+                            <li class="mb-2">/ Optimalizace rychlosti</li>
+                            <li class="mb-2">/ Nasazení & HTTPS</li>
+                        </ul>
                     </div>
-                    <div class="card" style="grid-column: 1 / 7;" data-reveal>
+                    <div class="card" style="grid-column: span 4;" data-reveal>
+                        <span class="mono mb-4">Web / Premium</span>
+                        <h3 class="display-2" style="font-size: 2.5rem;">od 16 000 Kč</h3>
+                        <p class="text-muted mb-8">Web s rozšířenými funkcemi a individuálním řešením na míru.</p>
+                        <ul class="mono" style="font-size: 0.8rem; list-style: none; padding: 0;">
+                            <li class="mb-2">/ Interaktivní prvky</li>
+                            <li class="mb-2">/ Další podstránky</li>
+                            <li class="mb-2">/ Automatizace</li>
+                            <li class="mb-2">/ Detailní UX ladění</li>
+                        </ul>
+                    </div>
+                    <div class="card" style="grid-column: span 6;" data-reveal>
                         <span class="mono mb-4">Servis / PC</span>
                         <h3 class="display-2" style="font-size: 2.5rem;">od 500 Kč</h3>
                         <p class="text-muted">Diagnostika, čištění, zrychlení, instalace systému a další servisní úkony pro vaši techniku.</p>
                     </div>
-                    <div class="card" style="grid-column: 7 / 13;" data-reveal>
+                    <div class="card" style="grid-column: span 6;" data-reveal>
                         <span class="mono mb-4">Hodinová Sazba</span>
                         <h3 class="display-2" style="font-size: 2.5rem;">600 Kč / hod</h3>
                         <p class="text-muted">Pro individuální konzultace, školení nebo specifické servisní zásahy mimo standardní balíčky.</p>
+                    </div>
+                </div>
+
+                <div class="grid-12" style="margin-top: 40px;">
+                    <div class="card" style="grid-column: span 12;" data-reveal>
+                        <h3 class="display-2 mb-8" style="font-size: 2rem;">Doplňkové <span class="outline-text">Služby</span></h3>
+                        <div class="grid-12" style="gap: 24px;">
+                            <div style="grid-column: span 6;">
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2 mb-4">
+                                    <span class="text-slate-300">Registrace domény + nastavení DNS</span>
+                                    <span class="font-bold text-accent">od 800 Kč</span>
+                                </div>
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2 mb-4">
+                                    <span class="text-slate-300">E-mail na doméně (zřízení + propojení)</span>
+                                    <span class="font-bold text-accent">od 900 Kč</span>
+                                </div>
+                            </div>
+                            <div style="grid-column: span 6;">
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2 mb-4">
+                                    <span class="text-slate-300">Nasazení na hosting (včetně HTTPS)</span>
+                                    <span class="font-bold text-accent">od 900 Kč</span>
+                                </div>
+                                <div class="flex justify-between items-center border-b border-slate-800 pb-2 mb-4">
+                                    <span class="text-slate-300">Úpravy / servis webu</span>
+                                    <span class="font-bold text-accent">od 500 Kč / hod</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center text-xs text-dim mt-8">Ceny jsou orientační. Finální nabídka je vždy upřesněna podle konkrétního zadání.</p>
                     </div>
                 </div>
             </div>
@@ -110,6 +150,11 @@
             <div class="footer-brand">
                 <a href="index.html" class="logo">GALBA<span>.</span></a>
                 <p class="mb-4" style="color: var(--text-muted); margin-top: 24px;">Digitální řemeslo ze Svitav. Stavím budoucnost, opravuji minulost.</p>
+                <div class="footer-legal" style="margin-top: 24px; font-size: 0.75rem; opacity: 0.5;">
+                    <a href="podminky.html" style="color: inherit; text-decoration: none; margin-right: 16px;">Obchodní podmínky</a>
+                    <a href="gdpr.html" style="color: inherit; text-decoration: none;">GDPR</a>
+                    <p style="margin-top: 8px;">© 2024 Jan Galba. Všechna práva vyhrazena.</p>
+                </div>
             </div>
             <div class="footer-links">
                 <span class="mono mb-4" style="display: block;">Navigace</span>
@@ -122,8 +167,8 @@
             </div>
             <div class="footer-contact">
                 <span class="mono mb-4" style="display: block;">Kontakt</span>
-                <p class="mb-2">info@jangalba.cz</p>
-                <p>+420 123 456 789</p>
+                <p class="mb-2">info@jangalba.eu</p>
+                <p>+420 775 600 674</p>
             </div>
         </div>
     </footer>
